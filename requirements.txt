@@ -37,6 +37,6 @@ sounddevice==0.4.1
 tables==3.6.1
 threadpoolctl==2.1.0
 tifffile==2020.9.30
-tqdm==4.50.0
+tqdm==4.66.3
 wincertstore==0.2
 zipp==3.2.0
